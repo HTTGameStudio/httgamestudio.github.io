@@ -1,0 +1,7 @@
+{
+  "ads": { "hint": true, "solve": true },
+  "hints": { "max": 3, "daily": 1 },
+  "solveVideos": 3,
+  "ageLimits": {},
+  "notice": null
+}
